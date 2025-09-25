@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    margin: 0px;
+    padding: 0px;
+    
+}
+.grid div{
+  background-color: brown;
+  width: 250px;
+  height: 500px;
+  margin:50px ;
+  
+}
+.grid{
+  display: grid;
+  justify-content: space-evenly;
+  grid-template-columns: auto auto auto;
+  margin:50px ;
+  margin-top:400px ;
+  
+}
+@media
+

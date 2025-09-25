@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;;
+    align-items: center;
+    background: rgb(2, 2, 2);
+    position: sticky;
+    top: 0px;
+}
+
+.midnav {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.nav div img {
+    margin-left: 50px;
+    width: 220px;
+
+}
+
+.midnav div a {
+    
+    text-decoration: none;
+    color: rgb(250, 246, 246); 
+    
+    font-size: 20px;
+    margin: 50px;
+}
+
+.nav div button {
+    size: 20px;
+    padding: 10px;
+    margin-right: 20px;
+
+
+}
+.ab{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+font-weight:50px ;
+background: #CF23BE;
+background: linear-gradient(to right, #eee9e9 0%, #efeef2 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+}
+.abb{
+     font-size: 60px;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    background: #CF23BE;
+background: linear-gradient(to right, #3723cf 0%, #c04fda 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+
+}
+.acc{
+     font-size: 50px;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    background: #CF23BE;
+background: linear-gradient(to right, #eee8ed 0%, #e7e8ed 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+
+}
+.body{ 
+    background-image:url(pragtex3.jpg) ;
+    background-size: 1600px 750px;
+    background-repeat: no-repeat; 
+}
+
+.image5 div div{
+    
+    color: beige;
+    text-align: center;
+    font-weight: 900;
+    
+}
+.image5{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+   margin-top: 230px;}
+
+   .image5 div a img{
+    display: flex;
+    height: 40px;
+
+    
+}
+.emerging{
+    display: flex;
+    margin-top: 180px;
+    color: #8059cf;
+    justify-content: center;
+}
+.para{ 
+    display: flex;
+    justify-content: center;
+    color: black;
+    margin-top: 10px;
+    text-align: center;
+    font: large;
+}
+
+.pimg{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+margin-top: 60px;
+margin-left: 60px;
+margin-right: 60px;
+
+
+}
+.pimg div img{
+    border-radius: 30px;
+    height: 500px; 
+    width: 400px;
+
+}
+.video{
+    position: absolute;
+    width: 100%;
+    top: -100px;
+    z-index: -1;
+
+}
+.grid div{
+    width: 380px;
+    height: 90px;
+    background-color: brown;
+    margin: 10px;
+    text-align: center;
+    
+    
+    
+}
+.grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.grid div p{
+    text-align: center;
+    padding-top:30px ;
+
+}
+.card{
+    width: 400px;
+    height: 500px;
+    
+    
+    background-color: rgb(26, 178, 205);
+    margin-left: 590px;
+    border-radius:10px ;
+}
+.lord {
+    color: aliceblue;
+font-size: 25px;
+    padding-top: 20px;
+    height: 240px;
+    margin: 28px 28px 28px  28px;  
+    
+    
+    
+}
+.coma{
+    color: aliceblue;
+    font-size: 100px;
+    height: 25px;
+    margin-left: 28px;
+}
+.photo img{
+    height:70px ;
+    width: 70px;
+    border-radius: 50px;
+}
+.footer{
+    height:70px ;
+    
+    margin-left: 28px;
+    margin-right: 28px;
+    display: flex;
+    padding-top: 70px;
+}
+.name{
+    color: aliceblue;
+    font-size: large;
+    margin: 10px;
+}
+.cris{
+    font-size:20px;
+}
+
+.por{
+    font-size: 15px;
+}
+.cris img{
+    height: 15px;
+    width:20px ;
+}
+@media(max-width:293px){
+.grid{
+    grid-template-columns:auto auto;
+}}
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+    
+
+
